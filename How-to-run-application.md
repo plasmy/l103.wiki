@@ -7,9 +7,9 @@ After cloning the repository:
 
 3. This step will differ depending on your Operating System.
 
-3a. For Windows, activate the virtual environment by running the command '\env\Scripts\activate.bat'. In the command line, you must be in the directory where you created the virtual environment.
+* For Windows, activate the virtual environment by running the command '\env\Scripts\activate.bat'. In the command line, you must be in the directory where you created the virtual environment.
 
-3b. For Linux/MacOS, activate the virtual environment by running the command '. env/bin/activate'. In the terminal, you must be in the directory where you created the virtual environment.
+* For Linux/MacOS, activate the virtual environment by running the command '. env/bin/activate'. In the terminal, you must be in the directory where you created the virtual environment.
 
 4. Move to the directory of the cloned repository.
 5. Install the requirements of the project with the command 'pip install -r requirements.txt'.
