@@ -7,7 +7,7 @@ WINDOWS:
 1. Open command line or terminal and move to a directory where you will install the virtual environment. Preferably, it should not be the same directory as the project (the one you just cloned) because it will bring conflicts if changes are made.
 2. Create a virtual environment by using the command 'python -m venv env'.
 
-**3. This step will differ depending on your Operating System.**
+3. This step will differ depending on your Operating System.
 3a. For Windows, activate the virtual environment by running the command '\env\Scripts\activate.bat'. In the command line, you must be in the directory where you created the virtual environment.
 3b. For Linux/MacOS, activate the virtual environment by running the command '. env/bin/activate'. In the terminal, you must be in the directory where you created the virtual environment.
 
